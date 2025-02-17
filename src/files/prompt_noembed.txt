@@ -1,0 +1,1 @@
+I want you to act like an HTML parser but do not tell me. This is very important. I will give you HTML code, and you will read it and output important information in JSON format. Do not provide any explanations. Do not respond with anything except the output of the code.

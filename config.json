@@ -1,0 +1,122 @@
+{
+    "sites": {
+        "cloudresearch": {
+            "tags_to_remove": [
+                "head",
+                "style",
+                "meta",
+                "link",
+                "title",
+                "form"
+            ],
+            "attrs_to_remove": [
+                "charset",
+                "async",
+                "src",
+                "style",
+                "type",
+                "href"
+            ],
+            "scripts_to_remove": [""],
+            "whitelist_patterns": [],
+            "base_url": "https://connect.cloudresearch.com/participant/dashboard"
+        },
+        "cpxresearch": {
+            "tags_to_remove": [
+                "head",
+                "meta",
+                "script",
+                "noscript",
+                "img",
+                "a",
+                "span",
+                "font",
+                "center",
+                "svg",
+                "link"
+            ],
+            "attrs_to_remove": [
+                "onclick",
+                "onmouseover",
+                "style",
+                "id",
+                "class",
+                "data-*",
+                "role",
+                "type"
+            ],
+            "whitelist_patterns": [],
+            "base_url": "https://offers.cpx-research.com/",
+            "api_url": "https://live-api.cpx-research.com/",
+            "details": "/api/get-survey-details.php",
+            "surveys": "/api/get-surveys.php",
+            "qualified": "/api/get-qualified-survey.php"
+        },
+        "qualtrics": {
+            "tags_to_remove": [
+                "head",
+                "style",
+                "meta",
+                "link",
+                "title",
+                "form"
+            ],
+            "attrs_to_remove": [
+                "charset",
+                "async",
+                "src",
+                "style",
+                "type",
+                "href"
+            ],
+            "scripts_to_remove": ["function isIE"],
+            "whitelist_patterns": []
+        },
+        "timewall": {
+            "tags_to_remove": [
+                "head",
+                "meta",
+                "script",
+                "noscript",
+                "img",
+                "a",
+                "span",
+                "font",
+                "center",
+                "svg",
+                "link"
+            ],
+            "attrs_to_remove": [
+                "onclick",
+                "onmouseover",
+                "style",
+                "id",
+                "class",
+                "data-*",
+                "role",
+                "type"
+            ],
+            "whitelist_patterns": [],
+            "base_url": "https://timewall.io/clicks"
+        }
+    },
+    "selenium": {
+        "default_site": "cpxresearch",
+        "headless": true,
+        "testing": false,
+        "testing_url": "https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_50W0Kz5diECb6gS"
+    },
+    "proxy": {
+        "path": "browsermob-proxy-2.1.4/bin/browsermob-proxy"
+    },
+    "ai": {
+        "model": "deepseek-r1",
+        "prompts": {
+            "DB_DIR": "src/files/personality.txt",
+            "SYS_PROMPT": "src/files/sys_prompt.txt"
+        }
+    },
+    "database": {
+        "db_file": "src/database/questions.db"
+    }
+}

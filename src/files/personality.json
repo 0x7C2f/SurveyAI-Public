@@ -1,0 +1,84 @@
+{
+    "Personal": {
+      "Gender": "Male",
+      "Age": 1995,
+      "MaritalStatus": "Married",
+      "Children": 4,
+      "Ethnicity": "White/Caucasian",
+      "Origin": "Not Hispanic, Latino, or Spanish",
+      "SexualOrientation": "Heterosexual",
+      "RelationshipStatus": "Married"
+    },
+    "Living": {
+      "Residence": "Owns a house",
+      "RenterInsurance": false,
+      "HouseholdSize": 6,
+      "Pets": {}
+    },
+    "Transportation": {
+      "PrimaryVehicle": "",
+      "VehicleType": "",
+      "PurchasedYear": null,
+      "DrivingHabits": "",
+      "Commute": ""
+    },
+    "Financial": {
+      "Income": "$200,000+ annually (before taxes)",
+      "FinancialStatus": {
+        "HouseholdIncome": "$200,000+ annually (before taxes)",
+        "HomeOwnership": true,
+        "CreditCards": {
+          "Count": 0,
+          "Types": []
+        },
+        "RetirementSavings": true
+      }
+    },
+    "Occupation": {
+      "Industry": "Finance/Banking",
+      "EmploymentStatus": "Employed",
+      "Field": "Finance/Banking",
+      "Role": "CEO",
+      "ManagementRole": true,
+      "WorkHours": "Varies",
+      "TechnologyInterest": {
+        "EarlyAdopter": false,
+        "TechGadgets": false,
+        "TechMagazines": false
+      }
+    },
+    "Media": {
+      "TVWatchingHours": "Varies",
+      "StreamingServices": ["Hulu", "Netflix", "HBO", "Peacock"],
+      "SocialMedia": {
+        "Instagram": false,
+        "Facebook": false,
+        "Twitter": true
+      },
+      "Podcasts": false,
+      "RadioListeningHours": "0 hours"
+    },
+    "Health & Lifestyle": {
+      "Exercise": {
+        "Frequency": "Varies",
+        "Hobbies": []
+      },
+      "Cooking": false,
+      "ShoppingPreference": "",
+      "GymMembership": false,
+      "Non-smoker": true,
+      "LowAlcoholConsumption": true,
+      "RecyclingHabits": true,
+      "ClimateChangeConcern": true,
+      "Volunteerism": false
+    },
+    "Travel": {
+      "InternationalTravel": {
+        "Traveled": false,
+        "LastTrip": "",
+        "ContinentsVisited": []
+      },
+      "VacationPreference": ""
+    }
+  }
+  
